@@ -2,7 +2,7 @@
 
 return [
     /**
-     * In MySQL for instance there is no nativ boolean data type.
+     * In MySQL for instance there is no native boolean data type.
      * Laravel creates a tinyint(1) if you migrate a boolean.
      * Switch this off if you want an actual tinyint
      * validation rule to be generated...
@@ -14,4 +14,10 @@ return [
      * Changes this to what ever fits best for you!
      */
     'string_min_length' => env('SCHEMA_RULES_STRING_MIN_LENGTH', 1),
+
+    /**
+     * Always skip these columns
+     */
+    'skip_columns' => ['created_at', 'updated_at', 'deleted_at'],
+
 ];

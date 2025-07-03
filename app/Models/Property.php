@@ -9,8 +9,14 @@ use Illuminate\Database\Eloquent\Model;
 
 class Property extends Model
 {
+    /** @use HasFactory<\Database\Factories\PropertyFactory> */
     use HasFactory;
 
+    /**
+     * The attributes that are mass assignable.
+     *
+     * @var list<string>
+     */
     protected $fillable = [
         'user_id',
         'name',
@@ -20,6 +26,9 @@ class Property extends Model
         'long',
     ];
 
+    /**
+     * Get the property's address.
+     */
     public function address(): Attribute
     {
         return new Attribute(
@@ -28,7 +37,7 @@ class Property extends Model
     }
 
     /**
-     * Get the user that owns the phone.
+     * Get the user that owns the property.
      */
     public function user(): BelongsTo
     {

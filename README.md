@@ -1,4 +1,4 @@
-# Laravel 10 從資料庫資料表結構描述自動產生基本驗證
+# Laravel 11 從資料庫資料表結構描述自動產生基本驗證
 
 引入 laracraft-tech 的 laravel-schema-rules 套件來擴增從資料庫資料表結構描述自動產生基本驗證，提供一個便利的方法產生各種強大的驗證規則來驗證傳入的 HTTP 請求。
 
@@ -39,8 +39,8 @@ $ npm run build
 ----
 
 ## 畫面截圖
-![](https://i.imgur.com/V2LrpUb.png)
+![](https://i.imgur.com/5X7U53F.png)
 > 產生房產資料表相對應表單請求
 
-![](https://i.imgur.com/WNkiL4B.png)
+![](https://i.imgur.com/D7SyRgw.png)
 > 驗證失敗會拋出一個例外並把適當的錯誤訊息回傳給使用者

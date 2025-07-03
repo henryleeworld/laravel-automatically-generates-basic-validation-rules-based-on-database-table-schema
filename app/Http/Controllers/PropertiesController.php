@@ -12,7 +12,7 @@ use Illuminate\View\View;
 class PropertiesController extends Controller
 {
     /**
-     * Display the user's profile form.
+     * Show the form for editing the specified resource.
      */
     public function edit(Request $request): View
     {
@@ -22,7 +22,7 @@ class PropertiesController extends Controller
     }
 
     /**
-     * Update the user's properties information.
+     * Update the specified resource in storage.
      */
     public function update(PropertiesUpdateRequest $request): RedirectResponse
     {
